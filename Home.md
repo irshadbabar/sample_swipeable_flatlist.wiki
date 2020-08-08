@@ -6,8 +6,9 @@ This project can be used anywhere in your app and sample implementation of the f
 Swipe left and right is available to delete item of the list. Some of the samples are provided here below.
 
 
-![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/1.jpeg)
-![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/1.jpeg)
-![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/1.jpeg)
+1. ![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/1.jpeg)
+1. ![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/2.jpeg)
+1. ![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/3.jpeg)
+1. ![](https://github.com/irshadbabar/sample_swipeable_flatlist/blob/master/images/4.jpeg)
 
 
